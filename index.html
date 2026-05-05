@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>If else if statement </title>
+    <style>
+        *{
+            background-color: rgb(3, 47, 32);
+            color: rgb(151, 149, 149);
+            text-align: center;
+            font-size: 40px;
+        }
+    </style>
+</head>
+<body>
+    <h1>If else If  else statement</h1>
+
+    <script>
+
+        function getvalue(){
+            var per = prompt("plz enetr your percentage")
+        }
+        var per = prompt("Enter your percentage");
+
+        if(per >= 80 && per <= 100){
+            document.write("you r in Merit")
+        }else if(per >= 60 && per <= 80){
+            document.write("you are in Ist Divison")
+        }else if(per >= 45 && per <= 60){
+            document.write("you r in IInd Divison")
+        }else if(per >= 33 && per <= 45){
+            document.write("you r IIIrd Divison")
+        }else if(per < 33 ){
+            document.write("you r fail")
+        }else{
+            document.write("plz enter a valid percentage")
+        }
+
+    </script>
+</body>
+</html>
